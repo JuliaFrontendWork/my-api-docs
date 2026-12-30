@@ -1,7 +1,7 @@
 import type { ZudokuConfig } from 'zudoku';
 
 const config: ZudokuConfig = {
-  basePath: '/my-api-docs',
+  basePath: '/my-api-docs/',
 
   metadata: {
     title: 'E-commerce API',
