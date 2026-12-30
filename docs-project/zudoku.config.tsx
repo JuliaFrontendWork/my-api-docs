@@ -11,7 +11,7 @@ const config: ZudokuConfig = {
   navigation: [
     {
       type: 'doc',
-      file: 'index',
+      file: 'home',
       path: '/',
       label: 'Home',
     },
@@ -22,11 +22,13 @@ const config: ZudokuConfig = {
         {
           type: 'doc',
           file: 'installation',
+          path: '/installation',
           label: 'Installation',
         },
         {
           type: 'doc',
           file: 'authorization',
+          path: '/authorization',
           label: 'Authorization',
         },
       ],
@@ -39,6 +41,7 @@ const config: ZudokuConfig = {
     {
       type: 'doc',
       file: 'about',
+      path: '/about',
       label: 'About',
     },
   ],
